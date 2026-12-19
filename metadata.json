@@ -1,0 +1,5 @@
+{
+  "name": "Melo",
+  "description": "Offline native Android music player with liquid-glass floating bars, dynamic Material You colors from artwork, HD equalizer, and tag editor.",
+  "requestFramePermissions": []
+}
